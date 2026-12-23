@@ -4,7 +4,7 @@ import joblib
 import pandas as pd
 
 # Load the trained model
-model = joblib.load("churn_model.pkl")
+model = joblib.load("decision_tree_model.pkl")
 
 # Page configuration
 st.set_page_config(
